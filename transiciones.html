@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #delay1 {
+            position: relative;
+            transition-property: font-size;
+            transition-duration: 4s;
+            transition-delay: 2s;
+            font-size: 14px;
+        }
+
+        #delay1:hover {
+            transition-property: font-size;
+            transition-duration: 4s;
+            transition-delay: 2s;
+            font-size: 36px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li id="long1">Transición larga, gradual...</li>
+        <li id="fast1">Transición muy rápida...</li>
+        <li id="delay1">Transición larga de un minuto de retraso...</li>
+        <li id="easeout">Usar intervalos de alejamiento...</li>
+        <li id="linear">Usar intervalos lineales...</li>
+        <li id="cubic1">Usar cúbica bézier(0.2, 0.4, 0.7, 0.8)...</li>
+    </ul>
+</body>
+
+</html>

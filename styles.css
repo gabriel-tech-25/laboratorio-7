@@ -1,0 +1,48 @@
+/* Estilos para los encabezados */
+html{
+    font-family: monospace;
+}
+header{
+   background-color: hsla(174, 57%, 55%, 0.5);
+   padding: 2rem;
+   text-align: center;
+   color: white;
+}
+
+/*estilos para la barra de navegacion*/
+nav{
+    text-align: center;
+}
+nav a {
+    color:#000;
+    text-decoration: none;
+    margin: 0 1.5rem;
+}
+nav a:hover{
+    color: chocolate;
+}
+/* estilos para la seccion principal */
+.contenedor{
+    width: 98%;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: blueviolet;
+    border-radius: .8rem;
+    box-shadow: 0 0 3rem rgb(167, 167, 167);
+}
+.contenedor h2{
+    color: #333;
+}
+.contenedor p{
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: white;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
